@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>International Transfer Cost Calculator | RatesLook</title>
+<meta name="description" content="Calculate recipient amount, upfront fee, exchange margin and total cost for an international money transfer.">
+<link rel="canonical" href="https://rateslook.com/transfer-calculator.html">
+<meta property="og:site_name" content="RatesLook">
+<meta property="og:title" content="International Transfer Cost Calculator | RatesLook">
+<meta property="og:description" content="Calculate recipient amount, upfront fee, exchange margin and total cost for an international money transfer.">
+<meta property="og:url" content="https://rateslook.com/transfer-calculator.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="International Transfer Cost Calculator | RatesLook">
+<meta name="twitter:description" content="Calculate recipient amount, upfront fee, exchange margin and total cost for an international money transfer.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1f5fa8">
+<!-- Google AdSense: after your site is approved, replace ca-pub-XXXXXXXXXXXXXXXX with your
+     AdSense publisher ID, then remove the comment markers around the script tag below.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<a class="brand" href="/">Rates<span>Look</span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/converter.html">Converter</a></li>
+<li><a href="/transfer-calculator.html">Calculators</a></li>
+<li><a href="/rates.html">All Rates</a></li>
+<li><a href="/best-remittance-services.html">Reviews</a></li>
+<li><a href="/currency-by-region.html">Regions</a></li>
+<li><a href="/glossary.html">Glossary</a></li>
+<li><a href="/about.html">About</a></li>
+</ul>
+</nav>
+<p class="rate-status" data-rate-status aria-live="polite"></p>
+</div>
+</header>
+
+<section class="hero"><div class="container">
+<h1>International Transfer Cost Calculator</h1>
+<p>Estimate how much your recipient receives, the upfront fee and the estimated margin cost when sending money abroad.</p>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="panel" data-transfer-calc data-from="USD" data-to="EUR">
+<div class="tool-form">
+<div class="field"><label for="tc-amount">Send amount</label><input id="tc-amount" class="tc-amount" type="number" min="0" step="any" value="1000"></div>
+<div class="field"><label for="tc-from">From</label><select id="tc-from" class="tc-from"></select></div>
+<div class="field"><label for="tc-to">To</label><select id="tc-to" class="tc-to"></select></div>
+<div class="field"><label for="tc-fee-type">Fee type</label><select id="tc-fee-type" class="tc-fee-type">
+<option value="fixed">Fixed fee</option><option value="percent">Percentage fee</option>
+</select></div>
+<div class="field"><label for="tc-fee">Fee amount / %</label><input id="tc-fee" class="tc-fee" type="number" min="0" step="any" value="0"></div>
+<div class="field"><label for="tc-offered">Offered rate (editable)</label><input id="tc-offered" class="tc-offered" type="number" min="0" step="any"></div>
+</div>
+<div class="tc-out"></div>
+</div>
+</div></section>
+
+<div class="adsense-slot" aria-label="Advertisement">AdSense display ad unit — connect your approved ad slot here</div>
+
+<section class="section"><div class="container prose">
+<h2>How the calculator works</h2>
+<ol>
+<li>Enter the amount you plan to send and choose the source and destination currencies.</li>
+<li>Set the provider fee as a fixed amount or a percentage of the transfer.</li>
+<li>Paste the provider's quoted rate into the offered rate field; the reference rate is pre-filled for comparison.</li>
+<li>Read the recipient amount, fee, estimated margin cost and total cost percentage.</li>
+</ol>
+<p>The tool separates the <strong>upfront fee</strong> from the <strong>exchange-rate margin</strong>, which is the
+difference between the reference rate and the rate your provider applies. A low headline fee can still
+hide a wide margin, so compare the final amount received.</p>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="grid grid-3">
+<a class="card" href="/margin-calculator.html"><h3>Margin Analyzer</h3><p>Measure how wide a provider's rate margin is against the reference rate.</p></a>
+<a class="card" href="/money-transfer.html"><h3>Transfer Comparison</h3><p>Understand how banks, specialists and agents typically price transfers.</p></a>
+<a class="card" href="/best-remittance-services.html"><h3>Provider Reviews</h3><p>Channel-by-channel strengths, weaknesses and red flags to check.</p></a>
+</div>
+</div></section>
+
+<section class="section"><div class="container faq">
+<h2>Calculator FAQ</h2>
+<details><summary>Is the result a guaranteed quote?</summary>
+<p>No. The estimate uses an illustrative reference rate and your entered fee and offered rate. The
+final amount depends on the licensed provider's confirmed quote, timing and any intermediary deductions.</p></details>
+<details><summary>Where do I find the provider's offered rate?</summary>
+<p>Start a quote on the provider's website or app and look for the rate shown before you confirm.
+Copy that rate into the offered rate field to compare it against the reference value.</p></details>
+<details><summary>What counts as the total cost?</summary>
+<p>Total cost combines the upfront fee and the value lost through the weaker exchange margin, expressed
+in the source currency and as a percentage of the amount sent.</p></details>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="notice">Reference estimate only, not financial advice or a provider quote. Verify fees,
+regulation and the final received amount directly with your chosen provider.</div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "International Transfer Cost Calculator", "url": "https://rateslook.com/transfer-calculator.html", "description": "Calculate recipient amount, upfront fee, exchange margin and total cost for an international money transfer.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the result a guaranteed quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. The estimate uses an illustrative reference rate and your entered fee and offered rate. The\nfinal amount depends on the licensed provider's confirmed quote, timing and any intermediary deductions."}}, {"@type": "Question", "name": "Where do I find the provider's offered rate?", "acceptedAnswer": {"@type": "Answer", "text": "Start a quote on the provider's website or app and look for the rate shown before you confirm.\nCopy that rate into the offered rate field to compare it against the reference value."}}, {"@type": "Question", "name": "What counts as the total cost?", "acceptedAnswer": {"@type": "Answer", "text": "Total cost combines the upfront fee and the value lost through the weaker exchange margin, expressed\nin the source currency and as a percentage of the amount sent."}}]}]}</script><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>RatesLook</h4>
+<p>Reference currency exchange rates, money-transfer cost comparison and interest-rate
+information for personal and business use. Rates are illustrative and do not constitute
+financial, tax or investment advice.</p>
+</div>
+<div>
+<h4>Tools</h4>
+<ul>
+<li><a href="/converter.html">Currency Converter</a></li>
+<li><a href="/transfer-calculator.html">Transfer Cost Calculator</a></li>
+<li><a href="/margin-calculator.html">Margin Analyzer</a></li>
+<li><a href="/budget-converter.html">Travel Budget Converter</a></li>
+<li><a href="/tip-calculator.html">Tip &amp; Bill Splitter</a></li>
+<li><a href="/purchasing-power.html">Purchasing Power Calculator</a></li>
+<li><a href="/salary-converter.html">Salary Converter</a></li>
+<li><a href="/daily-budget.html">Daily Budget Splitter</a></li>
+<li><a href="/recurring-transfer.html">Recurring Transfer Planner</a></li>
+<li><a href="/savings-interest.html">Savings Interest Calculator</a></li>
+<li><a href="/provider-comparison.html">Provider Comparison</a></li>
+<li><a href="/cash-card-comparison.html">Cash vs Card Estimator</a></li>
+<li><a href="/atm-withdrawal-planner.html">ATM Withdrawal Planner</a></li>
+<li><a href="/spread-calculator.html">Spread Calculator</a></li>
+<li><a href="/allocation-splitter.html">Allocation Splitter</a></li>
+<li><a href="/annual-savings.html">Annual Savings Calculator</a></li>
+<li><a href="/card-fee-breakdown.html">Card Fee Breakdown</a></li>
+<li><a href="/rates.html">All Exchange Rates</a></li>
+<li><a href="/money-transfer.html">Transfer Comparison</a></li>
+<li><a href="/best-remittance-services.html">Remittance Reviews</a></li>
+<li><a href="/send-money-abroad-guide.html">Send Money Guide</a></li>
+<li><a href="/travel-money-guide.html">Travel Money Guide</a></li>
+<li><a href="/how-exchange-rates-work.html">How FX Rates Work</a></li>
+<li><a href="/remittance-corridors.html">Remittance Corridors</a></li>
+<li><a href="/read-a-transfer-quote.html">Read a Transfer Quote</a></li>
+<li><a href="/money-transfer-scams.html">Transfer Scams &amp; Red Flags</a></li>
+<li><a href="/cards-cash-abroad.html">Cards &amp; Cash Abroad</a></li>
+<li><a href="/send-money-family-guide.html">Sending Money Home</a></li>
+<li><a href="/mid-market-rate.html">Mid-Market Rate</a></li>
+<li><a href="/cheapest-way-to-send-money.html">Cheapest Transfers</a></li>
+<li><a href="/foreign-transaction-fees.html">Foreign Fees Guide</a></li>
+<li><a href="/travel-currency-tips.html">Travel Currency Tips</a></li>
+<li><a href="/currency-by-region.html">Currencies by Region</a></li>
+<li><a href="/glossary.html">FX Glossary</a></li>
+<li><a href="/guides.html">Currency Guides</a></li>
+<li><a href="/interest-rates.html">Interest Rates</a></li>
+</ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="/about.html">About</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="/privacy.html">Privacy Policy</a></li>
+<li><a href="/terms.html">Terms of Use</a></li>
+<li><a href="/disclaimer.html">Disclaimer</a></li>
+</ul>
+</div>
+</div>
+<div class="copyright">&copy; <span id="year"></span> RatesLook.com. All rights reserved.
+RatesLook is not affiliated with any bank, broker or money-transfer provider.</div>
+</div>
+</footer>
+<script src="/assets/js/rates.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
