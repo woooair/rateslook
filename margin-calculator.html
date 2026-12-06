@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exchange Rate Margin Analyzer | RatesLook</title>
+<meta name="description" content="Analyze the exchange-rate margin between a provider&#x27;s offered rate and the reference rate, with shortfall per transfer.">
+<link rel="canonical" href="https://rateslook.com/margin-calculator.html">
+<meta property="og:site_name" content="RatesLook">
+<meta property="og:title" content="Exchange Rate Margin Analyzer | RatesLook">
+<meta property="og:description" content="Analyze the exchange-rate margin between a provider&#x27;s offered rate and the reference rate, with shortfall per transfer.">
+<meta property="og:url" content="https://rateslook.com/margin-calculator.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Exchange Rate Margin Analyzer | RatesLook">
+<meta name="twitter:description" content="Analyze the exchange-rate margin between a provider&#x27;s offered rate and the reference rate, with shortfall per transfer.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1f5fa8">
+<!-- Google AdSense: after your site is approved, replace ca-pub-XXXXXXXXXXXXXXXX with your
+     AdSense publisher ID, then remove the comment markers around the script tag below.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<a class="brand" href="/">Rates<span>Look</span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/converter.html">Converter</a></li>
+<li><a href="/transfer-calculator.html">Calculators</a></li>
+<li><a href="/rates.html">All Rates</a></li>
+<li><a href="/best-remittance-services.html">Reviews</a></li>
+<li><a href="/currency-by-region.html">Regions</a></li>
+<li><a href="/glossary.html">Glossary</a></li>
+<li><a href="/about.html">About</a></li>
+</ul>
+</nav>
+<p class="rate-status" data-rate-status aria-live="polite"></p>
+</div>
+</header>
+
+<section class="hero"><div class="container">
+<h1>Exchange Rate Margin Analyzer</h1>
+<p>Compare a provider's offered rate against the reference rate and see the margin and shortfall on your transfer.</p>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="panel" data-margin-calc data-from="USD" data-to="EUR">
+<div class="tool-form">
+<div class="field"><label for="mc-amount">Amount to send</label><input id="mc-amount" class="mc-amount" type="number" min="0" step="any" value="1000"></div>
+<div class="field"><label for="mc-from">From</label><select id="mc-from" class="mc-from"></select></div>
+<div class="field"><label for="mc-to">To</label><select id="mc-to" class="mc-to"></select></div>
+<div class="field"><label for="mc-offered">Offered rate (editable)</label><input id="mc-offered" class="mc-offered" type="number" min="0" step="any"></div>
+</div>
+<div class="mc-out"></div>
+</div>
+</div></section>
+
+<div class="adsense-slot" aria-label="Advertisement">AdSense display ad unit — connect your approved ad slot here</div>
+
+<section class="section"><div class="container prose">
+<h2>How to read the margin</h2>
+<p>The margin is the percentage gap between the reference rate and the rate your provider offers.
+A weaker offered rate means a negative margin relative to the reference, and the shortfall shows how
+much less your recipient receives because of that gap.</p>
+<ul>
+<li><strong>Rate margin:</strong> percentage difference between offered and reference rate.</li>
+<li><strong>Shortfall:</strong> target-currency value lost versus the reference conversion.</li>
+<li><strong>Shortfall per 1,000:</strong> a standardised figure so you can compare providers on equal ground.</li>
+</ul>
+</div></section>
+
+<section class="section"><div class="container faq">
+<h2>Margin FAQ</h2>
+<details><summary>What is a good exchange margin?</summary>
+<p>There is no single threshold; it varies by corridor and amount. Compare the shortfall per 1,000
+sent across at least two providers rather than judging the margin percentage in isolation.</p></details>
+<details><summary>Why is the reference rate different from my bank's rate?</summary>
+<p>Providers add a margin to cover costs and profit. The reference rate on this site is an illustrative
+baseline, not an interbank live quote.</p></details>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="notice">Illustrative comparison only. Confirm the actual rate, fees and regulation with
+licensed providers before transferring money.</div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Exchange Rate Margin Analyzer", "url": "https://rateslook.com/margin-calculator.html", "description": "Analyze the exchange-rate margin between a provider's offered rate and the reference rate, with shortfall per transfer.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good exchange margin?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single threshold; it varies by corridor and amount. Compare the shortfall per 1,000\nsent across at least two providers rather than judging the margin percentage in isolation."}}, {"@type": "Question", "name": "Why is the reference rate different from my bank's rate?", "acceptedAnswer": {"@type": "Answer", "text": "Providers add a margin to cover costs and profit. The reference rate on this site is an illustrative\nbaseline, not an interbank live quote."}}]}]}</script><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>RatesLook</h4>
+<p>Reference currency exchange rates, money-transfer cost comparison and interest-rate
+information for personal and business use. Rates are illustrative and do not constitute
+financial, tax or investment advice.</p>
+</div>
+<div>
+<h4>Tools</h4>
+<ul>
+<li><a href="/converter.html">Currency Converter</a></li>
+<li><a href="/transfer-calculator.html">Transfer Cost Calculator</a></li>
+<li><a href="/margin-calculator.html">Margin Analyzer</a></li>
+<li><a href="/budget-converter.html">Travel Budget Converter</a></li>
+<li><a href="/tip-calculator.html">Tip &amp; Bill Splitter</a></li>
+<li><a href="/purchasing-power.html">Purchasing Power Calculator</a></li>
+<li><a href="/salary-converter.html">Salary Converter</a></li>
+<li><a href="/daily-budget.html">Daily Budget Splitter</a></li>
+<li><a href="/recurring-transfer.html">Recurring Transfer Planner</a></li>
+<li><a href="/savings-interest.html">Savings Interest Calculator</a></li>
+<li><a href="/provider-comparison.html">Provider Comparison</a></li>
+<li><a href="/cash-card-comparison.html">Cash vs Card Estimator</a></li>
+<li><a href="/atm-withdrawal-planner.html">ATM Withdrawal Planner</a></li>
+<li><a href="/spread-calculator.html">Spread Calculator</a></li>
+<li><a href="/allocation-splitter.html">Allocation Splitter</a></li>
+<li><a href="/annual-savings.html">Annual Savings Calculator</a></li>
+<li><a href="/card-fee-breakdown.html">Card Fee Breakdown</a></li>
+<li><a href="/rates.html">All Exchange Rates</a></li>
+<li><a href="/money-transfer.html">Transfer Comparison</a></li>
+<li><a href="/best-remittance-services.html">Remittance Reviews</a></li>
+<li><a href="/send-money-abroad-guide.html">Send Money Guide</a></li>
+<li><a href="/travel-money-guide.html">Travel Money Guide</a></li>
+<li><a href="/how-exchange-rates-work.html">How FX Rates Work</a></li>
+<li><a href="/remittance-corridors.html">Remittance Corridors</a></li>
+<li><a href="/read-a-transfer-quote.html">Read a Transfer Quote</a></li>
+<li><a href="/money-transfer-scams.html">Transfer Scams &amp; Red Flags</a></li>
+<li><a href="/cards-cash-abroad.html">Cards &amp; Cash Abroad</a></li>
+<li><a href="/send-money-family-guide.html">Sending Money Home</a></li>
+<li><a href="/mid-market-rate.html">Mid-Market Rate</a></li>
+<li><a href="/cheapest-way-to-send-money.html">Cheapest Transfers</a></li>
+<li><a href="/foreign-transaction-fees.html">Foreign Fees Guide</a></li>
+<li><a href="/travel-currency-tips.html">Travel Currency Tips</a></li>
+<li><a href="/currency-by-region.html">Currencies by Region</a></li>
+<li><a href="/glossary.html">FX Glossary</a></li>
+<li><a href="/guides.html">Currency Guides</a></li>
+<li><a href="/interest-rates.html">Interest Rates</a></li>
+</ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="/about.html">About</a></li>
+<li><a href="/contact.html">Contact</a></li>
+<li><a href="/privacy.html">Privacy Policy</a></li>
+<li><a href="/terms.html">Terms of Use</a></li>
+<li><a href="/disclaimer.html">Disclaimer</a></li>
+</ul>
+</div>
+</div>
+<div class="copyright">&copy; <span id="year"></span> RatesLook.com. All rights reserved.
+RatesLook is not affiliated with any bank, broker or money-transfer provider.</div>
+</div>
+</footer>
+<script src="/assets/js/rates.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
