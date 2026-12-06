@@ -1,0 +1,13 @@
+# Cloudflare Pages redirect rules for RatesLook
+# Domains: canonical https://rateslook.com
+# If you later add ratestool.com or rateslook.cn, point them here and add:
+#   https://ratestool.com/*  https://rateslook.com/:splat  301
+#   https://www.rateslook.com/*  https://rateslook.com/:splat  301
+
+# Enforce HTTPS and root host for www
+https://www.rateslook.com/*  https://rateslook.com/:splat  301
+
+# Legacy / clean redirects (extend as you add pages)
+/converter  /converter.html  301
+/transfer  /money-transfer.html  301
+/rates  /interest-rates.html  301
