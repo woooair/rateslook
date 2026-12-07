@@ -1,4 +1,4 @@
 # Ads.txt for Google AdSense.
 # After your site is approved, replace ca-pub-XXXXXXXXXXXXXXXX with your real
 # AdSense publisher ID (the same one used in the AdSense script in the HTML head).
-google.com, ca-pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-6037804085960306, DIRECT, f08c47fec0942fa0
